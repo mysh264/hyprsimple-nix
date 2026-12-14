@@ -22,13 +22,13 @@
 # files, the way hyprsimple expects them.
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "hyprsimple";
-  version = "0.4.9";
+  version = "0.5.1";
 
   src = fetchFromGitHub {
     owner = "rizukirr";
     repo = "hyprsimple";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-6PnzAX8rAlSJOSy6EJa7a4enGe3OV4Um0QgslO5uPIw=";
+    hash = "sha256-8VLwgt/hC4NOvVxhInncZR54D1K4GufrElDXrfGJtj8=";
   };
 
   # Patches 1 to 4, 6 and 7 only add a branch taken when /etc/hyprsimple
